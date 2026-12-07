@@ -1,0 +1,26 @@
+{
+  "name": "node-rbac-auth-api",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "author": "Ahmed Saleem Shaikh",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "postinstall": "prisma generate",
+    "migrate": "prisma migrate dev --schema=./prisma/schema.prisma"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.2.0",
+    "@prisma/client": "^7.2.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "prisma": "^7.2.0"
+  }
+}
